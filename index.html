@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>LNU-CESO</title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+
+    <!-- Favicons -->
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Vendor CSS Files -->
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+    <!-- Main CSS File -->
+    <link href="assets/css/main.css" rel="stylesheet">
+
+    
+  </head>
+
+  <body class="index-page">
+
+    <header id="header" class="header d-flex align-items-center fixed-top">
+      <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+        <a href="index.html" class="logo d-flex align-items-center me-auto">
+          <!-- Uncomment the line below if you also wish to use an image logo --> 
+          <img src="C:\Users\Mary joy\OneDrive\Documents\CESO PROJECT\CESO Logos\LNU LOGO.png" alt=""> 
+          <img src="C:\Users\Mary joy\OneDrive\Documents\CESO PROJECT\CESO Logos\CES Logo-modified.png" alt=""> 
+          <h1 class="sitename">LNU-CESO</h1>
+        </a>
+
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Extention Agenda/Services </a></li>        
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#team">Office Personnel</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+
+      </div>
+    </header>
+
+    <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+      <div class="hero-carousel">
+        <!-- Carousel Items -->
+        <div class="carousel-inner">
+          <!-- Slide 1 -->
+          <div class="carousel-item active">
+            <img src="C:\Users\Mary joy\OneDrive\Documents\CESO PROJECT\CESO Logos\CESO.jpg" alt="Hero Image 1">
+          </div>
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <img src="C:\Users\Mary joy\OneDrive\Pictures\Screenshots\CESO Tarps\TarPic28.jpg" alt="Hero Image 2">
+          </div>
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <img src="C:\Users\Mary joy\OneDrive\Documents\CESO PROJECT\CESO Logos\CESO 3.jpg" alt="Hero Image 2">
+          </div>
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <img src="C:\Users\Mary joy\OneDrive\Documents\CESO PROJECT\CESO Logos\CESO1.jpg" alt="Hero Image 2">
+          </div>
+          <!-- Slide 3 -->
+          <div class="carousel-item">
+            <img src="C:\Users\Mary joy\OneDrive\Pictures\Screenshots\CESO Tarps\Tarabasa01.jpeg" alt="Hero Image 3">
+          </div>
+        </div>
+        
+        <!-- Carousel Controls -->
+        <button class="carousel-control prev" onclick="moveSlide(-1)">&#10094;</button>
+        <button class="carousel-control next" onclick="moveSlide(1)">&#10095;</button>
+      </div>
+      <div class="container d-flex flex-column align-items-center">
+        <h2 data-aos="fade-up" data-aos-delay="50">COMMUNITY EXTENSION SERVICES</h2>
+        <p data-aos="fade-up" data-aos-delay="100"><em>"We Are Happy To Be Of Service To The Community"</em></p>
+      </div>
+    </section><!-- /Hero Section -->
+
+    <script>
+    let currentSlide = 0;
+
+    function showSlide(index) {
+      const slides = document.querySelectorAll('.carousel-item');
+      if (index >= slides.length) currentSlide = 0;
+      if (index < 0) currentSlide = slides.length - 1;
+      
+      slides.forEach(slide => slide.classList.remove('active'));
+      slides[currentSlide].classList.add('active');
+    }
+
+    function moveSlide(n) {
+      showSlide(currentSlide += n);
+    }
+
+    // Auto slide change every 5 seconds
+    setInterval(() => {
+      moveSlide(1);
+    }, 5000);
+    </script>
+
+    <!-- About Section -->
+    <section id="about" class="section light-background">
+      <div class="container">
+        <div class="row gy-4">
+          
+          <!-- Left Column -->
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <h3>ABOUT US</h3>
+            
+            <!-- First Image -->
+            <img src="C:\Users\Mary joy\Downloads\ABOUT US.png" class="img-fluid rounded-4 mb-4" alt="About Us">
+    
+            <h4>Vision</h4>
+            <p style="text-align: justify;">
+              A globally recognized university of education, management, arts, and sciences geared towards the inclusive 
+              growth and sustainability of society.
+            </p>
+    
+            <h4>Mission</h4>
+            <p style="text-align: justify;">
+              To produce globally recognized human capital along teacher education, management, arts, and sciences, responsive 
+              to the development needs of society.
+            </p>
+          </div>
+    
+        <!-- Right Column -->
+        <div class="col-lg-6" data-aos="fade-up" data-aos-delay="250">
+          <div class="content ps-0 ps-lg-5">
+            
+            <p style="text-align: justify;">
+            The Community Extension Services Office (CESO) of Leyte Normal University aligns its programs with the Philippine 
+            government's long-term development goals, which include poverty alleviation, sustainable development, and people
+            empowerment. Guided by CHED's objectives and the university's vision and mission, CESO proudly implements programs
+            for sustainable and impactful community engagement.
+            </p>
+    
+            <h4>Objectives</h4>
+            <ul class="about-list">
+              <li><i class="bi bi-check-circle-fill"></i> <span>To formulate and implement an effective mechanism for planning, policy-making, financing, management, monitoring, and assessment of the Extension Service of the University.</span></li>
+              <li><i class="bi bi-check-circle-fill"></i> <span>To build and develop the technological abilities of the faculty for a more effective extension service.</span></li>
+              <li><i class="bi bi-check-circle-fill"></i> <span>To produce functionally literate, worthwhile, self-sufficient, and innovative citizens instilled with the values necessary to become effective members of society.</span></li>
+              <li><i class="bi bi-check-circle-fill"></i> <span>To produce citizens who are prepared with livelihood and technical skills that ensure productivity.</span></li>
+              <li><i class="bi bi-check-circle-fill"></i> <span>To maximize the transfer of research-based technologies in the service areas.</span></li>
+              <li><i class="bi bi-check-circle-fill"></i> <span>To create an environment that nurtures dynamic involvement of the University, government, national and international non-government organizations, and industrial establishments in developing the depressed communities.</span></li>
+            </ul>
+          </div>
+        </div>
+        
+        <div class="col-lg-12 text-center" data-aos="fade-up" data-aos-delay="300">
+          <h3>Sustainable Development Goals (SDGs)</h3>
+          <p style="text-align: justify; max-width: 800px; margin: auto;">
+            The programs align with the UN's 17 Sustainable Development Goals, integrating sustainability into education, 
+            research, and community service. These initiatives advance quality education, reduce inequalities, 
+            support climate action, and promote sustainable economic growth for a better future.
+          </p>
+          
+          <!-- SDG Cards Section -->
+          <div class="row justify-content-center mt-4">
+            <!-- SDG 1 - No Poverty -->
+            <div class="col-md-2 col-4 mb-3">
+              <div class="card shadow p-2 sdg-card sdg-1" data-sdg="1" data-bs-toggle="modal" data-bs-target="#sdgModal">
+                <img src="assets/img/E_WEB_01.png" class="card-img-top rounded-4 img-fluid" style="max-width: 80px; margin: auto;" alt="No Poverty">
+                <div class="sdg-title">No Poverty</div>
+              </div>
+            </div>
+            
+            <!-- SDG 2 - Zero Hunger -->
+            <div class="col-md-2 col-4 mb-3">
+              <div class="card shadow-sm p-2 sdg-card sdg-2" data-sdg="2" data-bs-toggle="modal" data-bs-target="#sdgModal">
+                <img src="assets/img/E_WEB_02.png" class="card-img-top rounded-4 img-fluid" style="max-width: 80px; margin: auto;" alt="Zero Hunger">
+                <div class="sdg-title">Zero Hunger</div>
+              </div>
+            </div>
+        
+            <!-- SDG 3 - Good Health -->
+            <div class="col-md-2 col-4 mb-3">
+              <div class="card shadow-sm p-2 sdg-card sdg-3" data-sdg="3" data-bs-toggle="modal" data-bs-target="#sdgModal">
+                <img src="assets/img/E_WEB_03.png" class="card-img-top rounded-4 img-fluid" style="max-width: 80px; margin: auto;" alt="Good Health">
+                <div class="sdg-title">Good Health</div>
+              </div>
+            </div>
+        
+            <!-- SDG 4 - Quality Education -->
+            <div class="col-md-2 col-4 mb-3">
+              <div class="card shadow-sm p-2 sdg-card sdg-4" data-sdg="4" data-bs-toggle="modal" data-bs-target="#sdgModal">
+                <img src="assets/img/E_WEB_04.png" class="card-img-top rounded-4 img-fluid" style="max-width: 80px; margin: auto;" alt="Quality Education">
+                <div class="sdg-title">Quality Education</div>
+              </div>
+            </div>
+        
+            <!-- SDG 5 - Gender Equality -->
+            <div class="col-md-2 col-4 mb-3">
+              <div class="card shadow-sm p-2 sdg-card sdg-5" data-sdg="5" data-bs-toggle="modal" data-bs-target="#sdgModal">
+                <img src="assets/img/E_WEB_05.png" class="card-img-top rounded-4 img-fluid" style="max-width: 80px; margin: auto;" alt="Gender Equality">
+                <div class="sdg-title">Gender Equality</div>
+              </div>
+            </div>
+        
+            <!-- SDG 6 - Clean Water -->
+            <div class="col-md-2 col-4 mb-3">
+              <div class="card shadow-sm p-2 sdg-card sdg-6" data-sdg="6" data-bs-toggle="modal" data-bs-target="#sdgModal">
+                <img src="assets/img/E_WEB_06.png" class="card-img-top rounded-4 img-fluid" style="max-width: 80px; margin: auto;" alt="Clean Water">
+                <div class="sdg-title">Clean Water</div>
+              </div>
+            </div>
+        
+            <!-- SDG 7 - Affordable Energy -->
+            <div class="col-md-2 col-4 mb-3">
+              <div class="card shadow-sm p-2 sdg-card sdg-7" data-sdg="7" data-bs-toggle="modal" data-bs-target="#sdgModal">
+                <img src="assets/img/E_WEB_07.png" class="card-img-top rounded-4 img-fluid" style="max-width: 80px; margin: auto;" alt="Affordable Energy">
+                <div class="sdg-title">Affordable Energy</div>
+              </div>
+            </div>
+        
+            <!-- SDG 8 - Decent Work -->
+            <div class="col-md-2 col-4 mb-3">
+              <div class="card shadow-sm p-2 sdg-card sdg-8" data-sdg="8" data-bs-toggle="modal" data-bs-target="#sdgModal">
+                <img src="assets/img/E_WEB_08.png" class="card-img-top rounded-4 img-fluid" style="max-width: 80px; margin: auto;" alt="Decent Work">
+                <div class="sdg-title">Decent Work</div>
+              </div>
+            </div>
+        
+            <!-- SDG 9 - Industry Innovation -->
+            <div class="col-md-2 col-4 mb-3">
+              <div class="card shadow-sm p-2 sdg-card sdg-9" data-sdg="9" data-bs-toggle="modal" data-bs-target="#sdgModal">
+                <img src="assets/img/E_WEB_09.png" class="card-img-top rounded-4 img-fluid" style="max-width: 80px; margin: auto;" alt="Industry Innovation">
+                <div class="sdg-title">Industry Innovation</div>
+              </div>
+            </div>
+        
+            <!-- SDG 10 - Reduced Inequalities -->
+            <div class="col-md-2 col-4 mb-3">
+              <div class="card shadow-sm p-2 sdg-card sdg-10" data-sdg="10" data-bs-toggle="modal" data-bs-target="#sdgModal">
+                <img src="assets/img/E_WEB_10.png" class="card-img-top rounded-4 img-fluid" style="max-width: 80px; margin: auto;" alt="Reduced Inequalities">
+                <div class="sdg-title">Reduced Inequalities</div>
+              </div>
+            </div>
+        
+            <!-- SDG 11 - Sustainable Cities -->
+            <div class="col-md-2 col-4 mb-3">
+              <div class="card shadow-sm p-2 sdg-card sdg-11" data-sdg="11" data-bs-toggle="modal" data-bs-target="#sdgModal">
+                <img src="assets/img/E_WEB_11.png" class="card-img-top rounded-4 img-fluid" style="max-width: 80px; margin: auto;" alt="Sustainable Cities">
+                <div class="sdg-title">Sustainable Cities</div>
+              </div>
+            </div>
+        
+            <!-- SDG 12 - Responsible Consumption -->
+            <div class="col-md-2 col-4 mb-3">
+              <div class="card shadow-sm p-2 sdg-card sdg-12" data-sdg="12" data-bs-toggle="modal" data-bs-target="#sdgModal">
+                <img src="assets/img/E_WEB_12.png" class="card-img-top rounded-4 img-fluid" style="max-width: 80px; margin: auto;" alt="Responsible Consumption">
+                <div class="sdg-title">Responsible Consumption</div>
+              </div>
+            </div>
+        
+            <!-- SDG 13 - Climate Action -->
+            <div class="col-md-2 col-4 mb-3">
+              <div class="card shadow-sm p-2 sdg-card sdg-13" data-sdg="13" data-bs-toggle="modal" data-bs-target="#sdgModal">
+                <img src="assets/img/E_WEB_13.png" class="card-img-top rounded-4 img-fluid" style="max-width: 80px; margin: auto;" alt="Climate Action">
+                <div class="sdg-title">Climate Action</div>
+              </div>
+            </div>
+        
+            <!-- SDG 14 - Life Below Water -->
+            <div class="col-md-2 col-4 mb-3">
+              <div class="card shadow-sm p-2 sdg-card sdg-14" data-sdg="14" data-bs-toggle="modal" data-bs-target="#sdgModal">
+                <img src="assets/img/E_WEB_14.png" class="card-img-top rounded-4 img-fluid" style="max-width: 80px; margin: auto;" alt="Life Below Water">
+                <div class="sdg-title">Life Below Water</div>
+              </div>
+            </div>
+        
+            <!-- SDG 15 - Life on Land -->
+            <div class="col-md-2 col-4 mb-3">
+              <div class="card shadow-sm p-2 sdg-card sdg-15" data-sdg="15" data-bs-toggle="modal" data-bs-target="#sdgModal">
+                <img src="assets/img/E_WEB_15.png" class="card-img-top rounded-4 img-fluid" style="max-width: 80px; margin: auto;" alt="Life on Land">
+                <div class="sdg-title">Life on Land</div>
+              </div>
+            </div>
+        
+            <!-- SDG 16 - Peace and Justice -->
+            <div class="col-md-2 col-4 mb-3">
+              <div class="card shadow-sm p-2 sdg-card sdg-16" data-sdg="16" data-bs-toggle="modal" data-bs-target="#sdgModal">
+                <img src="assets/img/E_WEB_16.png" class="card-img-top rounded-4 img-fluid" style="max-width: 80px; margin: auto;" alt="Peace and Justice">
+                <div class="sdg-title">Peace and Justice</div>
+              </div>
+            </div>
+            
+            <!-- SDG 17 - Partnerships -->
+            <div class="col-md-2 col-4 mb-3">
+              <div class="card shadow-sm p-2 sdg-card sdg-17" data-sdg="17" data-bs-toggle="modal" data-bs-target="#sdgModal">
+                <img src="assets/img/E_WEB_17.png" class="card-img-top rounded-4 img-fluid" style="max-width: 80px; margin: auto;" alt="Partnerships">
+                <div class="sdg-title">Partnerships</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Modal for displaying SDG projects -->
+      <div class="modal fade" id="sdgModal" tabindex="-1" aria-labelledby="sdgModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h5 class="modal-title" id="sdgModalLabel">SDG Projects</h5>
+              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+              <div id="sdgContent">
+                <!-- Content will be loaded dynamically via JavaScript -->
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services section light-background">
+      <div class="container section-title" data-aos="fade-up">
+          <h2>Services</h2>
+          <p>Extension Service Thrust and Priorities</p>
+      </div>
+
+        <div class="container">
+      <div class="row">
+        <div class="col-lg-6 mb-4">
+          <div class="card">
+            <div class="card-header bg-primary text-white">
+              <h3 class="mb-0">Long-term Community-based Development Programs</h3>
+            </div>
+            <div class="card-body p-0">
+              <div class="list-group list-group-flush" id="longTermPrograms">
+                <!-- Item 1 -->
+                <div class="list-group-item list-group-item-action">
+                  <div class="d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#fitnessDetails" aria-expanded="false" aria-controls="fitnessDetails">
+                    <strong>Physical Fitness & Sports Development</strong>
+                    <i class="fas fa-chevron-down toggle-icon"></i>
+                  </div>
+                  <div class="collapse mt-2" id="fitnessDetails" data-parent="#longTermPrograms">
+                    <p>Enhancing community well-being through fitness activities, sports events, and training sessions.</p>
+                    <button class="btn btn-sm btn-outline-primary" onclick="toggleReport('fitness-report')">
+                      <i class="fas fa-image me-1"></i> Activities
+                    </button>
+                    <div id="fitness-report" class="mt-2 d-none">
+                      <img src="C:\Users\Mary joy\Downloads\Pabalhas 1.jpg" class="img-fluid rounded" alt="Fitness Program">
+                      <img src="C:\Users\Mary joy\Downloads\Pabalhas.jpg" class="img-fluid rounded" alt="Fitness Program">
+                      <div class="text-muted small mt-1">On August 4, the Community Extension Services Office (CESO) of Leyte Normal University successfully conducted the Pabalhas Project at San Miguelay, Sta. Fe, Leyte. The outreach activity aimed to promote volunteerism and extend support to local beneficiaries. Student volunteers, faculty, and staff actively participated in preparing and distributing goods and resources to the community.
+                        Throughout the day, the CESO office and its volunteers showcased teamwork, dedication, and the university’s commitment to community engagement. The Pabalhas Project not only provided essential assistance
+                        but also strengthened the bond between LNU and its partner communities, leaving a positive and lasting impact.</div>
+                      <div class="text-muted small mt-1">Pabalhas Project: August 2024</div>
+                    </div>
+                    <div class="text-end mt-2">
+                      <button class="btn btn-sm btn-outline-secondary" onclick="collapseParent(this)">
+                        <i class="fas fa-times me-1"></i> Close
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                
+                <!-- Item 2 -->
+                <div class="list-group-item list-group-item-action">
+                  <div class="d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#educationDetails" aria-expanded="false" aria-controls="educationDetails">
+                    <strong>Information, Communication & Education</strong>
+                    <i class="fas fa-chevron-down toggle-icon"></i>
+                  </div>
+                  <div class="collapse mt-2" id="educationDetails" data-parent="#longTermPrograms">
+                    <p>Utilizing effective communication methods, campaigns, and educational activities.</p>
+                    <button class="btn btn-sm btn-outline-primary" onclick="toggleReport('education-report')">
+                      <i class="fas fa-image me-1"></i> Activities
+                    </button>
+                    <div id="education-report" class="mt-2 d-none">
+                      <img src="C:\Users\Mary joy\OneDrive\Pictures\Screenshots\CESO Tarps\TarPic3.jpg" class="img-fluid rounded" alt="Education Program">
+                      <img src="C:\Users\Mary joy\OneDrive\Pictures\Screenshots\CESO Tarps\TarPic22.jpg" class="img-fluid rounded" alt="Education Program">
+                      <div class="text-muted small mt-1">On October 7, the Community Extension Services Office (CESO) of Leyte Normal University implemented Project Boxskwelahan: An Enrichment Program for Young Children. The program aimed to provide engaging and educational activities to enhance the learning experiences of young children in the community.
+                        Volunteers from LNU, including students, faculty, and staff, facilitated interactive sessions, 
+                        storytelling, and creative exercises that encouraged the children to explore, learn, and have fun. T
+                        he activity not only enriched the children’s educational experience but also strengthened the connection 
+                        between the university and the local community.</div>
+                      <div class="text-muted small mt-1">Boxskwelahan Project: October 2024</div>
+                    </div>
+                    <div class="text-end mt-2">
+                      <button class="btn btn-sm btn-outline-secondary" onclick="collapseParent(this)">
+                        <i class="fas fa-times me-1"></i> Close
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                
+                <!-- Item 3 -->
+                <div class="list-group-item list-group-item-action">
+                  <div class="d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#environmentDetails" aria-expanded="false" aria-controls="environmentDetails">
+                    <strong>Environmental Protection & Conservation</strong>
+                    <div>
+                      <span class="badge bg-secondary me-2">Coming Soon</span>
+                      <i class="fas fa-chevron-down toggle-icon"></i>
+                    </div>
+                  </div>
+                  <div class="collapse mt-2" id="environmentDetails" data-parent="#longTermPrograms">
+                    <p>Future program focused on environmental awareness, tree planting, and conservation initiatives to protect our natural resources.</p>
+                    <div class="text-end mt-2">
+                      <button class="btn btn-sm btn-outline-secondary" onclick="collapseParent(this)">
+                        <i class="fas fa-times me-1"></i> Close
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                
+                <!-- Item 4 -->
+                <div class="list-group-item list-group-item-action">
+                  <div class="d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#cultureDetails" aria-expanded="false" aria-controls="cultureDetails">
+                    <strong>Cultural & Arts Development</strong>
+                    <div>
+                      <span class="badge bg-secondary me-2">Coming Soon</span>
+                      <i class="fas fa-chevron-down toggle-icon"></i>
+                    </div>
+                  </div>
+                  <div class="collapse mt-2" id="cultureDetails" data-parent="#longTermPrograms">
+                    <p>Future program to promote local arts, cultural heritage preservation, and creative expression in the community.</p>
+                    <div class="text-end mt-2">
+                      <button class="btn btn-sm btn-outline-secondary" onclick="collapseParent(this)">
+                        <i class="fas fa-times me-1"></i> Close
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                
+                <!-- Item 5 -->
+                <div class="list-group-item list-group-item-action">
+                  <div class="d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#livelihoodDetails" aria-expanded="false" aria-controls="livelihoodDetails">
+                    <strong>Livelihood & Skills Training</strong>
+                    <div>
+                      <span class="badge bg-secondary me-2">Coming Soon</span>
+                      <i class="fas fa-chevron-down toggle-icon"></i>
+                    </div>
+                  </div>
+                  <div class="collapse mt-2" id="livelihoodDetails" data-parent="#longTermPrograms">
+                    <p>Future program offering vocational training, entrepreneurship workshops, and job skills development to enhance economic opportunities.</p>
+                    <div class="text-end mt-2">
+                      <button class="btn btn-sm btn-outline-secondary" onclick="collapseParent(this)">
+                        <i class="fas fa-times me-1"></i> Close
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                
+                <!-- Item 6 -->
+                <div class="list-group-item list-group-item-action">
+                  <div class="d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#infraDetails" aria-expanded="false" aria-controls="infraDetails">
+                    <strong>Community Infrastructure Development</strong>
+                    <div>
+                      <span class="badge bg-secondary me-2">Coming Soon</span>
+                      <i class="fas fa-chevron-down toggle-icon"></i>
+                    </div>
+                  </div>
+                  <div class="collapse mt-2" id="infraDetails" data-parent="#longTermPrograms">
+                    <p>Future program focused on improving community facilities, public spaces, and essential infrastructure projects.</p>
+                    <div class="text-end mt-2">
+                      <button class="btn btn-sm btn-outline-secondary" onclick="collapseParent(this)">
+                        <i class="fas fa-times me-1"></i> Close
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="col-lg-6 mb-4">
+          <div class="card">
+            <div class="card-header bg-success text-white">
+              <h3 class="mb-0">Community Outreach Programs</h3>
+            </div>
+            <div class="card-body p-0">
+              <div class="list-group list-group-flush" id="outreachPrograms">
+                <!-- Outreach Item 1 -->
+                <div class="list-group-item list-group-item-action">
+                  <div class="d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#medicalDetails" aria-expanded="false" aria-controls="medicalDetails">
+                    <strong>Medical/Dental/Optical Missions</strong>
+                    <i class="fas fa-chevron-down toggle-icon"></i>
+                  </div>
+                  <div class="collapse mt-2" id="medicalDetails" data-parent="#outreachPrograms">
+                    <p>Free health check-ups, dental services, and distribution of eyeglasses.</p>
+                    <div class="d-flex gap-2">
+                      <button class="btn btn-sm btn-outline-success" onclick="toggleReport('medical-report')">
+                        <i class="fas fa-image me-1"></i> Photos
+                      </button>
+                    </div>
+                    <div id="medical-report" class="mt-2 d-none">
+                      <img src="medical-report.jpg" class="img-fluid rounded" alt="Medical Mission">
+                      <div class="text-muted small mt-1">Last event: May 15, 2023</div>
+                    </div>
+                    <div class="text-end mt-2">
+                      <button class="btn btn-sm btn-outline-secondary" onclick="collapseParent(this)">
+                        <i class="fas fa-times me-1"></i> Close
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                
+                <!-- Outreach Item 2 -->
+                <div class="list-group-item list-group-item-action">
+                  <div class="d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#disasterDetails" aria-expanded="false" aria-controls="disasterDetails">
+                    <strong>Disaster Relief Operations</strong>
+                    <div>
+                      <span class="badge bg-secondary me-2">Coming Soon</span>
+                      <i class="fas fa-chevron-down toggle-icon"></i>
+                    </div>
+                  </div>
+                  <div class="collapse mt-2" id="disasterDetails" data-parent="#outreachPrograms">
+                    <p>Future emergency response program providing immediate assistance during natural disasters and calamities.</p>
+                    <div class="text-end mt-2">
+                      <button class="btn btn-sm btn-outline-secondary" onclick="collapseParent(this)">
+                        <i class="fas fa-times me-1"></i> Close
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                
+                <!-- Outreach Item 3 -->
+                <div class="list-group-item list-group-item-action">
+                  <div class="d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#feedingDetails" aria-expanded="false" aria-controls="feedingDetails">
+                    <strong>Feeding Programs</strong>
+                    <div>
+                      <span class="badge bg-secondary me-2">Coming Soon</span>
+                      <i class="fas fa-chevron-down toggle-icon"></i>
+                    </div>
+                  </div>
+                  <div class="collapse mt-2" id="feedingDetails" data-parent="#outreachPrograms">
+                    <p>Future initiative to provide nutritious meals to underprivileged community members, especially children and elderly.</p>
+                    <div class="text-end mt-2">
+                      <button class="btn btn-sm btn-outline-secondary" onclick="collapseParent(this)">
+                        <i class="fas fa-times me-1"></i> Close
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                
+                <!-- Outreach Item 4 -->
+                <div class="list-group-item list-group-item-action">
+                  <div class="d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#scholarshipDetails" aria-expanded="false" aria-controls="scholarshipDetails">
+                    <strong>Scholarship Grants</strong>
+                    <div>
+                      <span class="badge bg-secondary me-2">Coming Soon</span>
+                      <i class="fas fa-chevron-down toggle-icon"></i>
+                    </div>
+                  </div>
+                  <div class="collapse mt-2" id="scholarshipDetails" data-parent="#outreachPrograms">
+                    <p>Future educational support program offering financial assistance to deserving students in the community.</p>
+                    <div class="text-end mt-2">
+                      <button class="btn btn-sm btn-outline-secondary" onclick="collapseParent(this)">
+                        <i class="fas fa-times me-1"></i> Close
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                
+                <!-- Outreach Item 5 -->
+                <div class="list-group-item list-group-item-action">
+                  <div class="d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#seniorDetails" aria-expanded="false" aria-controls="seniorDetails">
+                    <strong>Senior Citizen Assistance</strong>
+                    <div>
+                      <span class="badge bg-secondary me-2">Coming Soon</span>
+                      <i class="fas fa-chevron-down toggle-icon"></i>
+                    </div>
+                  </div>
+                  <div class="collapse mt-2" id="seniorDetails" data-parent="#outreachPrograms">
+                    <p>Future program dedicated to supporting elderly community members through various services and activities.</p>
+                    <div class="text-end mt-2">
+                      <button class="btn btn-sm btn-outline-secondary" onclick="collapseParent(this)">
+                        <i class="fas fa-times me-1"></i> Close
+                      </button>
+                    </div>
+                  </div>
+                </div>
+                
+                <!-- Outreach Item 6 -->
+                <div class="list-group-item list-group-item-action">
+                  <div class="d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#pwdDetails" aria-expanded="false" aria-controls="pwdDetails">
+                    <strong>Persons with Disability Support</strong>
+                    <div>
+                      <span class="badge bg-secondary me-2">Coming Soon</span>
+                      <i class="fas fa-chevron-down toggle-icon"></i>
+                    </div>
+                  </div>
+                  <div class="collapse mt-2" id="pwdDetails" data-parent="#outreachPrograms">
+                    <p>Future program aimed at improving accessibility, providing assistive devices, and creating inclusive opportunities for persons with disabilities.</p>
+                    <div class="text-end mt-2">
+                      <button class="btn btn-sm btn-outline-secondary" onclick="collapseParent(this)">
+                        <i class="fas fa-times me-1"></i> Close
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+    // Toggle reports
+    function toggleReport(reportId) {
+      var report = document.getElementById(reportId);
+      report.classList.toggle('d-none');
+      
+      if (!report.classList.contains('d-none')) {
+        report.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      }
+    }
+
+    // Close parent collapse
+    function collapseParent(button) {
+      var collapseElement = button.closest('.collapse');
+      var bsCollapse = new bootstrap.Collapse(collapseElement, {
+        toggle: false
+      });
+      bsCollapse.hide();
+      
+      // Update the chevron icon
+      var header = collapseElement.previousElementSibling;
+      var icon = header.querySelector('.toggle-icon');
+      icon.classList.remove('fa-chevron-up');
+      icon.classList.add('fa-chevron-down');
+    }
+
+    // Initialize collapse behavior
+    document.addEventListener('DOMContentLoaded', function() {
+      // Toggle chevron icons when collapse is shown/hidden
+      document.querySelectorAll('.collapse').forEach(collapse => {
+        collapse.addEventListener('show.bs.collapse', function() {
+          const icon = this.previousElementSibling.querySelector('.toggle-icon');
+          icon.classList.remove('fa-chevron-down');
+          icon.classList.add('fa-chevron-up');
+        });
+        
+        collapse.addEventListener('hide.bs.collapse', function() {
+          const icon = this.previousElementSibling.querySelector('.toggle-icon');
+          icon.classList.remove('fa-chevron-up');
+          icon.classList.add('fa-chevron-down');
+        });
+      });
+      
+      // Close when clicking outside
+      document.addEventListener('click', function(event) {
+        if (!event.target.closest('.list-group-item')) {
+          document.querySelectorAll('.collapse.show').forEach(openCollapse => {
+            const bsCollapse = new bootstrap.Collapse(openCollapse, {
+              toggle: false
+            });
+            bsCollapse.hide();
+          });
+        }
+      });
+    });
+    </script>
+     <style>
+      .list-group-item {
+        transition: all 0.3s ease;
+        cursor: pointer;
+      }
+      
+      .list-group-item:hover {
+        background-color: #fafaf8;
+      }
+      
+      .card {
+        box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      }
+      
+      .toggle-icon {
+        transition: transform 0.3s ease;
+      }
+      
+      .collapse.show .toggle-icon {
+        transform: rotate(180deg);
+      }
+      
+      .btn-outline-secondary {
+        border-color: #6c757d;
+        color: #6c757d;
+      }
+      
+      .btn-outline-secondary:hover {
+        background-color: #6c757d;
+        color: white;
+      }
+      
+      /* Ensure only one item is open at a time */
+      .collapse:not(.show) {
+        display: none;
+      }
+      </style>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section dark-background">
+
+      <img src="C:\Users\Mary joy\OneDrive\Documents\CESO PROJECT\CESO Logos\LNU2.jpg" class="testimonials-bg" alt="">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/Jonas.png" class="testimonial-img" alt="">
+                <h3>JONAS P. VILLAS, Ph.D.</h4>
+                <h4>Vice President 
+                  Office of  Research, Innovation and Extension
+                </h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/Lowell.png" class="testimonial-img" alt="">
+                <h3>LOWELL A. QUISUMBING, D.M.</h3>
+                <h4>Director Community Extension Services Office</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+            
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <img src="assets/img/Jhoana.png"  class="testimonial-img" alt="">
+                <h3>JHOANNA LYN KRISTIA G. AYLES</h3>
+                <h4>Administrative Aide VI</h4>
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section><!-- /Testimonials Section -->
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Portfolio</h2>
+        <p>EXTENTIONS PROGRAMS</p>
+      </div><!-- End Section Title -->
+
+      <div class="container">
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+          <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
+            <li data-filter="*" class="filter-active">All</li>
+            <li data-filter=".filter-app">TaraBasa</li>
+            <li data-filter=".filter-product">E-Skills Project</li>
+            <li data-filter=".filter-branding">Boxskwelahan</li>
+            <li data-filter=".filter-books">Pabalhas Project</li>
+          </ul><!-- End Portfolio Filters -->
+
+          <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div class="portfolio-content h-100">
+                <img src="C:\Users\Mary joy\OneDrive\Pictures\Screenshots\CESO Tarps\Tarabasa01.jpeg"class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>T-Basa 1</h4>
+                  <p>TaraBAsa Project</p>
+                  <a href="C:\Users\Mary joy\Pictures\Screenshots\CESO Tarps\Tarabasa01.jpeg" title="App 1" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <div class="portfolio-content h-100">
+                <img src="C:\Users\Mary joy\OneDrive\Pictures\Screenshots\CESO Tarps\TarPic7.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>E-Skill 1</h4>
+                  <p>E-Skills Project</p>
+                  <a href="C:\Users\Mary joy\Pictures\Screenshots\CESO Tarps\TarPic7.jpg" title="Product 1" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <div class="portfolio-content h-100">
+                <img src="C:\Users\Mary joy\OneDrive\Pictures\Screenshots\CESO Tarps\TarPic1.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Box 1</h4>
+                  <p>Boxskwelahan Project</p>
+                  <a href="C:\Users\Mary joy\Pictures\Screenshots\CESO Tarps\TarPic1.jpg" title="Branding 1" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
+              <div class="portfolio-content h-100">
+                <img src="C:\Users\Mary joy\OneDrive\Pictures\Screenshots\CESO Tarps\TarPic19.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Sport 1</h4>
+                  <p>Pabalhas Project</p>
+                  <a href="C:\Users\Mary joy\OneDrive\Pictures\Screenshots\CESO Tarps\TarPic19.jpg" title="Branding 1" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div class="portfolio-content h-100">
+                <img src="C:\Users\Mary joy\OneDrive\Pictures\Screenshots\CESO Tarps\Tara Basa02.jpeg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>T-Basa 2</h4>
+                  <p>TaraBasa Project</p>
+                  <a href="C:\Users\Mary joy\OneDrive\Pictures\Screenshots\CESO Tarps\Tara Basa02.jpeg"title="App 2" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <div class="portfolio-content h-100">
+                <img src="C:\Users\Mary joy\OneDrive\Pictures\Screenshots\CESO Tarps\TarPic28.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>E-Skill 2</h4>
+                  <p>E-Skills Project</p>
+                  <a href="C:\Users\Mary joy\Pictures\Screenshots\CESO Tarps\TarPic28.jpg" title="Product 2" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <div class="portfolio-content h-100">
+                <img src="C:\Users\Mary joy\OneDrive\Pictures\Screenshots\CESO Tarps\TarPic13.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Box 2</h4>
+                  <p>Boxskwelahan Project</p>
+                  <a href="C:\Users\Mary joy\Pictures\Screenshots\CESO Tarps\TarPic3.jpg" title="Branding 2" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
+              <div class="portfolio-content h-100">
+                <img src="C:\Users\Mary joy\OneDrive\Pictures\Screenshots\CESO Tarps\Pabalhas3.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Sport 2</h4>
+                  <p>Pabalhas Project</p>
+                  <a href="C:\Users\Mary joy\Pictures\Screenshots\CESO Tarps\Pabalhas3.jpg" title="Branding 2" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-app">
+              <div class="portfolio-content h-100">
+                <img src="C:\Users\Mary joy\OneDrive\Pictures\Screenshots\CESO Tarps\Tarabasa03.jpeg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>T-Basa 3</h4>
+                  <p>TaraBAsa Project</p>
+                  <a href="C:\Users\Mary joy\OneDrive\Pictures\Screenshots\CESO Tarps\Tarabasa03.jpeg" title="App 3" data-gallery="portfolio-gallery-app" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-product">
+              <div class="portfolio-content h-100">
+                <img src="C:\Users\Mary joy\OneDrive\Pictures\Screenshots\CESO Tarps\TarPic8.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>E-Skill 3</h4>
+                  <p>E-Skills Project</p>
+                  <a href="C:\Users\Mary joy\Pictures\Screenshots\CESO Tarps\TarPic8.jpg" title="Product 3" data-gallery="portfolio-gallery-product" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-branding">
+              <div class="portfolio-content h-100">
+                <img src="C:\Users\Mary joy\OneDrive\Pictures\Screenshots\CESO Tarps\TarPic22.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Box 3</h4>
+                  <p>Boxskwelahan Projects</p>
+                  <a href="C:\Users\Mary joy\Pictures\Screenshots\CESO Tarps\TarPic22.jpg" title="Branding 2" data-gallery="portfolio-gallery-branding" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-books">
+              <div class="portfolio-content h-100">
+                <img src="C:\Users\Mary joy\OneDrive\Pictures\Screenshots\CESO Tarps\TarPic18.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Sports 3</h4>
+                  <p>Pabalhas Projectsr</p>
+                  <a href="C:\Users\Mary joy\Pictures\Screenshots\CESO Tarps\TarPic18.jpg" title="Branding 3" data-gallery="portfolio-gallery-book" class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="portfolio-details.html" title="More Details" class="details-link"><i class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Portfolio Item -->
+
+          </div><!-- End Portfolio Container -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Portfolio Section -->
+
+    <!-- Team Section -->
+    <section id="team" class="team section light-background">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <section id="team">
+          <div class="section-title">
+            <h2>Team</h2>
+            <p>MEET OUR TEAM</p>
+          </div><!-- End Section Title -->
+        
+          <div class="container">
+            <div class="row gy-5">
+        
+              <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                <div class="member">
+                  <div class="pic">
+                    <img src="assets/img/Jonas.png" class="img-fluid team-img" alt="Jonas P. Villas">
+                  </div>
+                  <div class="member-info">
+                    <h4>JONAS P. VILLAS, Ph.D.</h4>
+                    <span>Vice President 
+                      Office of  Research, Innovation and Extension
+                    </span>
+                    <span>orie@lnu.edu.p</span>
+                  </div>
+                </div>
+              </div><!-- End Team Member -->
+        
+              <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                <div class="member">
+                  <div class="pic">
+                    <img src="assets/img/Lowell.png" class="img-fluid" alt="Lowell A. Quisumbing">
+                  </div>
+                  <div class="member-info">
+                    <h4>LOWELL A. QUISUMBING, D.M.</h4>
+                    <span>Director</span>
+                    <span>Community Extension Services Office</span>
+                      <span>lowellquisumbing@lnu.edu.ph</span>
+                  </div>
+                </div>
+              </div><!-- End Team Member -->
+        
+              <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                <div class="member">
+                  <div class="pic">
+                    <img src="assets/img/Jhoana.png" class="img-fluid" alt="">
+                  </div>
+                  <div class="member-info">
+                    <h4>JHOANNA LYN KRISTIA G. AYLES</h4>
+                    <span>Administrative Aide VI</span>
+                    <span>Community Extension Services Office</span>
+                    <span>ceso@lnu.edu.ph</span>
+                  </div>
+                </div>
+              </div><!-- End Team Member -->
+        
+            </div>
+          </div>
+    </section><!-- /Team Section -->
+        
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p>LNU_CESO Contact Information</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+          <div class="col-lg-6 ">
+            <div class="row gy-4">
+
+              <div class="col-lg-12">
+                <div class="info-item d-flex flex-column justify-content-center align-items-center" data-aos="fade-up" data-aos-delay="200">
+                  <i class="bi bi-geo-alt"></i>
+                  <h3>Address</h3>
+                  <p>Paterno Street, Tacloban City, 6500</p>
+                </div>
+              </div><!-- End Info Item -->
+
+              <div class="col-md-6">
+                <div class="info-item d-flex flex-column justify-content-center align-items-center" data-aos="fade-up" data-aos-delay="300">
+                  <i class="bi bi-telephone"></i>
+                  <h3>Call Us</h3>
+                  <p>+639 999 810 680</p>
+                </div>
+              </div><!-- End Info Item -->
+
+              <div class="col-md-6">
+                <div class="info-item d-flex flex-column justify-content-center align-items-center" data-aos="fade-up" data-aos-delay="400">
+                  <i class="bi bi-envelope"></i>
+                  <h3>Email Us</h3>
+                  <p>ceso@lnu.edu.ph</p>
+                </div>
+              </div><!-- End Info Item -->
+
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="500">
+              <div class="row gy-4">
+
+                <div class="col-md-6">
+                  <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                </div>
+
+                <div class="col-md-6 ">
+                  <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                </div>
+
+                <div class="col-md-12">
+                  <textarea class="form-control" name="message" rows="4" placeholder="Message" required=""></textarea>
+                </div>
+
+                <div class="col-md-12 text-center">
+                  <div class="loading">Loading</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">Your message has been sent. Thank you!</div>
+
+                  <button type="submit">Send Message</button>
+                </div>
+
+              </div>
+            </form>
+          </div><!-- End Contact Form -->
+
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+    </main>
+
+    <footer id="footer" class="footer dark-background">
+
+      <div class="container footer-top">
+        <div class="row gy-4">
+          <div class="col-lg-4 col-md-6 footer-about">
+            <a href="index.html" class="logo d-flex align-items-center">
+              <img src="C:\Users\Mary joy\Documents\CESO PROJECT\CESO Logos\LNU LOGO.png" alt=""> 
+                <img src="C:\Users\Mary joy\Documents\CESO PROJECT\CESO Logos\CES Logo-modified.png" alt=""> 
+              <span class="sitename">LNU-CESO</span>
+            </a>
+            <div class="footer-contact pt-3">
+              <p>Paterno Street</p>
+              <p>Tacloban City, 6500</p>
+              <p class="mt-3"><strong>Phone:</strong> <span>+639 999 810 680</span></p>
+              <p><strong>Email:</strong> <span>ceso@lnu.edu.ph</span></p>
+            </div>
+            <div class="social-links d-flex mt-4">
+              <a href="#" aria-label="Twitter">
+                <i class="bi bi-twitter-x"></i>
+              </a>
+              <a href="#" aria-label="Facebook">
+                <i class="bi bi-facebook"></i>
+              </a>
+              <a href="#" aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+              </a>
+              <a href="#" aria-label="LinkedIn">
+                <i class="bi bi-linkedin"></i>
+              </a>
+              
+            </div>
+          </div>
+
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Useful Links</h4>
+            <ul>
+              <li><i class="bi bi-chevron-right"></i> <a href="#">Home</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#">About us</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#">Services</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#">Terms of service</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#">Privacy policy</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Our Services</h4>
+            <ul>
+              <li><i class="bi bi-chevron-right"></i> <a href="#">Web Design</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#">Web Development</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#">Product Management</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#">Marketing</a></li>
+              <li><i class="bi bi-chevron-right"></i> <a href="#">Graphic Design</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-4 col-md-12 footer-newsletter">
+            <h4>Our Newsletter</h4>
+            <p>Subscribe to our newsletter and receive the latest news about our products and services!</p>
+            
+            <form action="forms/newsletter.php" method="post" class="php-email-form">
+              <div class="newsletter-form">
+                <label for="newsletter-email" class="visually-hidden">Enter your email</label>
+                <input type="email" id="newsletter-email" name="email" placeholder="Enter your email" required>
+                <input type="submit" value="Subscribe">
+              </div>
+              
+              <div class="loading">Loading</div>
+              <div class="error-message"></div>
+              <div class="sent-message">Your subscription request has been sent. Thank you!</div>
+            </form>
+          </div>        
+
+        </div>
+      </div>
+
+      <div class="container copyright text-center mt-4">
+        <p>©<strong class="px-1 sitename">LNU-CESO</strong> <span>All Rights Reserved</span></p>
+        <div class="credits">
+          <!-- All the links in the footer should remain intact. -->
+          <!-- You can delete the links only if you've purchased the pro version. -->
+          <!-- Licensing information: https://bootstrapmade.com/license/ -->
+          <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+          Designed by <a href="#" aria-label="IT Interns">IT Interns</a>        
+        </div>
+      </div>
+
+    </footer>
+
+    <!-- Scroll Top -->
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Scroll to top">
+    <i class="bi bi-arrow-up-short"></i>
+    </a>  
+
+    <!-- Preloader -->
+    <div id="preloader"></div>
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/php-email-form/validate.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+    <!-- Main JS File -->
+    <script src="assets/js/main.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+
+  </body>
+
+</html>
+
+
+  
+    
